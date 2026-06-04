@@ -17,16 +17,27 @@ A hands-on lab simulating enterprise user management in an Active Directory envi
 
 ## Screenshots
 **1. VM configuration**
+
 ![VM config](01-vm-config.png)
+
 **2. Domain controller roles (AD DS + DNS)**
+
 ![Server Manager](02-server-manager-roles.png)
+
 **3. Organizational unit structure**
+
 ![OU structure](03-ou-structure.png)
+
 **4. User accounts**
+
 ![Users](04-users.png)
+
 **5. Security group membership**
+
 ![Group members](05-group-members.png)
+
 **6. Group Policy Object linked to OU**
+
 ![GPO](06-gpo.png)
 
 ## What I Learned
